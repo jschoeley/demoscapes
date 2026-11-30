@@ -73,6 +73,11 @@ extra_regions <- list(
     key = "DE-E",
     parentKey = "DE",
     name = "Germany (East)"
+  ),
+  CreateEntry(
+    key = "XK",
+    parentKey = "none",
+    name = "Kosovo (under UNSC res. 1244)"
   )
 )
 
