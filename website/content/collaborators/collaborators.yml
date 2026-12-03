@@ -16,3 +16,6 @@
 - name: Octavio Bramajo
   blurb: Postdoctoral Researcher in the Institute for Evolutionary Medicine, University of Zurich, Switzerland. Earned a Ph.D. in Demography at the Center for Demographic Studies, Autonomous University of Barcelona, 2023.
   collections: [abramsetal2026, mortality, mpidr]
+- name: Paul Bachmann
+  blurb: Paul Bachmann is a PhD student at the Max Planck Institute for Demographic Research, studying how state action and individual resources together shape who is able to migrate and who is not.
+  collections: [wpp2024]
